@@ -16,7 +16,7 @@
 - [[Protección CSRF]]
 - [[Validación de entrada y prevención de inyección SQL]]
 
-## 🔌 Capa API
+## Capa API
 - [[Puntos finales del juego (games.php y game.php)]]
 - [[Puntos finales de trofeos (trophies.php y trophy.php)]]
 - [[Puntos finales de DLC y trofeo DLC]]
@@ -46,4 +46,4 @@
 - [[Diagrama entidad-relación (DIAGRAMA_ER.md)]]
 - [[Diagrama de flujo y ciclo de vida de la solicitud (DIAGRAMA_FLUJO.md)]]
 
-## Glosario
+## Glosario 
